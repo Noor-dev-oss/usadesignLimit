@@ -1,0 +1,469 @@
+:root {
+    --bg: #0a0a0a;
+    --ink: #111;
+    --ink-weak: #555;
+    --line: #eaeaea;
+    --white: #fff;
+}
+
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial;
+}
+
+
+/* Header (white bar, centered logo) */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+}
+
+.header .row {
+    min-height: 64px
+}
+
+.header .nav-link {
+    color: #111;
+    font-weight: 600;
+    letter-spacing: .06rem;
+    padding: .5rem .75rem
+}
+
+.header .nav-link:hover {
+    color: #000;
+    text-decoration: underline
+}
+
+.header .brand img {
+    height: 80px;
+}
+
+
+/* Hero */
+
+#hero .carousel-item {
+    height: 76vh;
+    min-height: 520px
+}
+
+#hero img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%
+}
+
+#hero .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(0, 0, 0, .45), rgba(0, 0, 0, .1))
+}
+
+#hero .caption {
+    position: absolute;
+    bottom: 12%;
+    left: 8%;
+    color: #fff
+}
+
+#hero .caption h1 {
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: .25rem;
+    font-size: clamp(1.8rem, 4vw, 3.2rem);
+}
+
+
+/* Ticker */
+
+.ticker {
+    background: #000;
+    overflow: hidden;
+    border-top: 1px solid #1b1b1b;
+    border-bottom: 1px solid #1b1b1b
+}
+
+.ticker .inner {
+    display: inline-block;
+    padding: 10px 0;
+    color: #fff;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .3rem;
+    white-space: nowrap;
+    animation: marq 22s linear infinite
+}
+
+@keyframes marq {
+    0% {
+        transform: translateX(0)
+    }
+    100% {
+        transform: translateX(-50%)
+    }
+}
+
+
+/* Sections */
+
+.section-divider {
+    height: 36px;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #cfd3d8;
+    font-size: 20px;
+    letter-spacing: .35rem;
+    padding: 30px 0 0px;
+}
+
+.section {
+    padding: 40px 0;
+}
+
+
+/* Categories */
+
+.category-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    background: #111;
+    cursor: pointer;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease, filter 0.7s ease;
+}
+
+.category-card .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.75));
+    opacity: 0.3;
+    transition: opacity 0.4s ease;
+}
+
+.category-card .title {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    font-weight: 800;
+    letter-spacing: 0.18rem;
+    text-transform: uppercase;
+    z-index: 3;
+    transition: transform 0.4s ease, opacity 0.3s ease;
+}
+
+
+/* 🟢 Centered Button */
+
+.category-card .cta {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    border: 2px solid #fff;
+    color: #fff;
+    border-radius: 100px;
+    padding: 10px 26px;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.05rem;
+    font-size: 0.9rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    opacity: 0;
+    transition: all 0.4s ease;
+    z-index: 4;
+}
+
+
+/* 🪄 Hover Effects */
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 28px 52px rgba(0, 0, 0, 0.5);
+}
+
+.category-card:hover img {
+    transform: scale(1.1);
+    filter: brightness(1.2) contrast(1.05);
+}
+
+.category-card:hover .overlay {
+    opacity: 0.7;
+}
+
+.category-card:hover .title {
+    transform: translateY(-10px);
+    opacity: 0.9;
+}
+
+.category-card:hover .cta {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.35);
+}
+
+
+/* ✨ Button Hover Glow */
+
+.category-card .cta:hover {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.6);
+}
+
+
+/* Tabs & Products */
+
+
+/* ===================================
+   🔹 PREMIUM TAB NAVIGATION
+   =================================== */
+
+.interest {
+    padding: 80px 0;
+}
+
+.interest h3 {
+    font-weight: 800;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+
+
+/* Tabs Container */
+
+.nav-pills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+}
+
+
+/* Individual Tab Buttons */
+
+.nav-pills .nav-link {
+    position: relative;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-weight: 500;
+    letter-spacing: 0.06rem;
+    text-transform: uppercase;
+    padding: 10px 24px;
+    border-radius: 100px;
+    transition: all 0.35s ease;
+    overflow: hidden;
+}
+
+
+/* Tab hover animation */
+
+.nav-pills .nav-link::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.15);
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    border-radius: 100px;
+    z-index: -1;
+}
+
+.nav-pills .nav-link:hover::before {
+    opacity: 1;
+}
+
+.nav-pills .nav-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.15);
+}
+
+
+/* Active tab style */
+
+.nav-pills .nav-link.active {
+    background: #fff;
+    color: #000;
+    font-weight: 700;
+    letter-spacing: 0.08rem;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+
+/* Tab fade animation */
+
+.tab-pane {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.tab-pane.active.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ===================================
+   🔹 PRODUCT CARD DESIGN
+   =================================== */
+
+.product-card {
+    background: #fff;
+    color: #111;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #e6e6e6;
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 28px 56px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Product Image */
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.08);
+    filter: brightness(1.1) contrast(1.05);
+}
+
+
+/* Product Info (Bottom Section) */
+
+.product-card .meta {
+    padding: 16px 20px 20px;
+    border-top: 1px solid #f1f1f1;
+}
+
+.product-card .meta strong {
+    font-weight: 700;
+    font-size: 1rem;
+    display: inline-block;
+    color: #000;
+}
+
+.product-card .meta span {
+    float: right;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #222;
+}
+
+.product-card .meta small {
+    display: block;
+    color: #777;
+    font-size: 0.8rem;
+    margin-top: 6px;
+}
+
+
+/* Center "Quick View" button */
+
+.product-card .quick {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -35%);
+    background: rgba(0, 0, 0, 0.85);
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 8px 28px;
+    border-radius: 100px;
+    text-decoration: none;
+    opacity: 0;
+    transition: all 0.4s ease;
+    font-weight: 600;
+    letter-spacing: 0.05rem;
+    font-size: 0.9rem;
+    backdrop-filter: blur(5px);
+    z-index: 5;
+}
+
+.product-card:hover .quick {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+
+/* Button hover glow */
+
+.product-card .quick:hover {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.6);
+}
+
+
+/* Subtle animation for text area */
+
+.product-card:hover .meta {
+    transform: translateY(4px);
+    transition: transform 0.4s ease;
+}
+
+
+/* Responsive spacing */
+
+@media (max-width: 767px) {
+    .nav-pills .nav-link {
+        padding: 8px 18px;
+        font-size: 0.8rem;
+    }
+    .product-card .meta {
+        padding: 12px 14px;
+    }
+}
+
+
+/* Footer */
+
+footer {
+    background: #0a0a0a;
+    border-top: 1px solid #1b1b1b
+}
+
+footer a {
+    color: #eaeaea;
+    text-decoration: none
+}
+
+footer a:hover {
+    text-decoration: underline
+}

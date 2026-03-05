@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Poly Printz </title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" href="assets/img/logo.png">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col d-none d-md-block">
+                    <ul class="nav">
+                        <li class="nav-item"><a class="nav-link" href="#men">MEN</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#women">WOMEN</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#boys">BOYS</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#girls">GIRLS</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#style">#POLYPRINTZSTYLE</a></li>
+                    </ul>
+                </div>
+                <div class="col-auto brand mx-auto text-center">
+                    <img src="assets/img/logo.png" alt="Poly Printz">
+                </div>
+                <div class="col d-flex justify-content-end align-items-center gap-3">
+                    <a href="#" class="text-dark"><i class="fa-regular fa-user"></i></a>
+                    <a href="#" class="text-dark"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#" class="text-dark"><i class="fa-solid fa-bag-shopping"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <header id="hero" class="position-relative">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-inner">
+                <div class="carousel-item active"><img src="assets/img/banner1.webp" alt="hero1">
+                    <div class="overlay"></div>
+                    <div class="caption">
+                        <h1>Bring It On — FW '25</h1>
+                    </div>
+                </div>
+                <div class="carousel-item"><img src="assets/img/banner2.webp" alt="hero2">
+                    <div class="overlay"></div>
+                    <div class="caption">
+                        <h1>Weekly New Drop</h1>
+                    </div>
+                </div>
+                <div class="carousel-item"><img src="assets/img/banner3.webp" alt="hero3">
+                    <div class="overlay"></div>
+                    <div class="caption">
+                        <h1>Ultra Clean UI</h1>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+        </div>
+    </header>
+
+    <!-- Ticker -->
+    <div class="ticker">
+        <div class="inner">
+            weekly new drop • smooth hover • gsap animations • premium looks • weekly new drop • smooth hover • gsap animations • premium looks •
+        </div>
+    </div>
+
+    <!-- Categories -->
+    <a id="men"></a>
+    <div class="section-divider">MEN</div>
+    <section class="section">
+        <div class="container-fluid">
+            <div class="row g-3">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/b-1.webp" alt="men T-SHIRTS">
+                        <div class="overlay"></div>
+                        <h6 class="title">T-SHIRTS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/b-2.webp" alt="men POLOS">
+                        <div class="overlay"></div>
+                        <h6 class="title">POLOS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/b-3.webp" alt="men SHIRTS">
+                        <div class="overlay"></div>
+                        <h6 class="title">SHIRTS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/b-4.webp" alt="men JEANS">
+                        <div class="overlay"></div>
+                        <h6 class="title">JEANS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a id="women"></a>
+    <div class="section-divider">WOMEN</div>
+    <section class="section">
+        <div class="container-fluid">
+            <div class="row g-3">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/w-1.webp" alt="women T-SHIRTS">
+                        <div class="overlay"></div>
+                        <h6 class="title">T-SHIRTS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/w-2.webp" alt="women TOPS">
+                        <div class="overlay"></div>
+                        <h6 class="title">TOPS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/w-3.webp" alt="women SHIRTS">
+                        <div class="overlay"></div>
+                        <h6 class="title">SHIRTS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/w-4.webp" alt="women JEANS">
+                        <div class="overlay"></div>
+                        <h6 class="title">JEANS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a id="boys"></a>
+    <div class="section-divider">BOYS</div>
+    <section class="section">
+        <div class="container-fluid">
+            <div class="row g-3">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/bb-1.webp" alt="boys T-SHIRTS">
+                        <div class="overlay"></div>
+                        <h6 class="title">T-SHIRTS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/bb-2.webp" alt="boys POLOS">
+                        <div class="overlay"></div>
+                        <h6 class="title">POLOS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/bb-3.webp" alt="boys SHIRTS">
+                        <div class="overlay"></div>
+                        <h6 class="title">SHIRTS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/bb-4.webp" alt="boys JEANS">
+                        <div class="overlay"></div>
+                        <h6 class="title">JEANS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a id="girls"></a>
+    <div class="section-divider">GIRLS</div>
+    <section class="section">
+        <div class="container-fluid">
+            <div class="row g-3">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/g-1.webp" alt="girls T-SHIRTS">
+                        <div class="overlay"></div>
+                        <h6 class="title">T-SHIRTS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/g-2.webp" alt="girls SHIRTS">
+                        <div class="overlay"></div>
+                        <h6 class="title">SHIRTS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/g-3.webp" alt="girls DRESSES">
+                        <div class="overlay"></div>
+                        <h6 class="title">DRESSES</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <article class="category-card">
+                        <img src="assets/img/g-4.webp" alt="girls JEANS">
+                        <div class="overlay"></div>
+                        <h6 class="title">JEANS</h6>
+                        <a href="#" class="cta">Shop Now</a>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- It May Interest You -->
+    <section class="section interest">
+        <div class="container-fluid">
+            <h3 class="text-center fw-bold text-uppercase mb-4">It May Interest You</h3>
+            <ul id="interestTabs" class="nav nav-pills justify-content-center mb-4 gap-2" role="tablist">
+                <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#pane-men" type="button">Men</button></li>
+                <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-women" type="button">Women</button></li>
+                <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-boys" type="button">Boys</button></li>
+                <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-girls" type="button">Girls</button></li>
+            </ul>
+            <div class="tab-content">
+                <div class="tab-pane fade show active" id="pane-men">
+                    <div class='row g-3'>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab1.webp" alt="Product 1">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 1</strong>
+                                        <span>PKR 3099</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2001</small>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab2.webp" alt="Product 2">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 2</strong>
+                                        <span>PKR 3199</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2002</small>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab3.webp" alt="Product 3">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 3</strong>
+                                        <span>PKR 3299</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2003</small>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab4.webp" alt="Product 4">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 4</strong>
+                                        <span>PKR 3399</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2004</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pane-women">
+                    <div class='row g-3'>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab5.webp" alt="Product 5">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 5</strong>
+                                        <span>PKR 3499</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2005</small>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab6.webp" alt="Product 6">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 6</strong>
+                                        <span>PKR 3599</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2006</small>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab7.webp" alt="Product 7">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 7</strong>
+                                        <span>PKR 3699</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2007</small>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab8.webp" alt="Product 8">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 8</strong>
+                                        <span>PKR 3799</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2008</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pane-boys">
+                    <div class='row g-3'>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab9.webp" alt="Product 9">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 9</strong>
+                                        <span>PKR 3899</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2009</small>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab10.webp" alt="Product 10">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 10</strong>
+                                        <span>PKR 3999</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2010</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pane-girls">
+                    <div class='row g-3'>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab11.webp" alt="Product 11">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 11</strong>
+                                        <span>PKR 4099</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2011</small>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="position-relative product-card h-100">
+                                <img src="assets/img/tab12.webp" alt="Product 12">
+                                <a href="#" class="quick">Quick View</a>
+                                <div class="meta">
+                                    <div class="d-flex justify-content-between">
+                                        <strong>Mono Item 12</strong>
+                                        <span>PKR 4199</span>
+                                    </div>
+                                    <small class="text-muted">SKU: PP-2012</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h6>We are Poly Printz</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Store Locator</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6>Support</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#">Track your order</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Exchange & Return</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6>Blogs</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#">News & Ideas</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6>Can we help you?</h6>
+                    <ul class="list-unstyled small">
+                        <li>Call us: 0311-1114441</li>
+                        <li>Mon–Fri 9:00 AM to 6:00 PM</li>
+                        <li>Email: support@polyprintz.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center text-secondary small mt-4">© 2025 Poly Printz — All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        /* assets/js/anti-inspect.js
+                                           Deterrent script:
+                                           - disables right-click context menu
+                                           - blocks common shortcuts (Ctrl+U, Ctrl+Shift+I, F12, Ctrl+S etc.)
+                                           - blocks Copy/Ctrl+C
+                                           - detects DevTools open (heuristic) and shows full-screen overlay
+                                           - NOT foolproof — only a deterrent for casual users
+                                        */
+
+        (function() {
+            'use strict';
+
+            // ---------- Config ----------
+            const OVERLAY_ID = '__pp_protect_overlay';
+            const CHECK_INTERVAL = 800; // ms, devtools check interval
+            const DEVTOOLS_THRESHOLD = 160; // px difference heuristic (outerWidth - innerWidth)
+
+            // ---------- Utility: create overlay ----------
+            function showOverlay(reason) {
+                if (document.getElementById(OVERLAY_ID)) return;
+                const overlay = document.createElement('div');
+                overlay.id = OVERLAY_ID;
+                overlay.style.position = 'fixed';
+                overlay.style.inset = '0';
+                overlay.style.zIndex = '999999';
+                overlay.style.background = 'linear-gradient(135deg, rgba(0,0,0,.95), rgba(20,20,20,.95))';
+                overlay.style.display = 'flex';
+                overlay.style.alignItems = 'center';
+                overlay.style.justifyContent = 'center';
+                overlay.style.color = '#fff';
+                overlay.style.textAlign = 'center';
+                overlay.style.padding = '30px';
+                overlay.innerHTML = `
+      <div style="max-width:700px">
+        <h2 style="margin:0 0 12px;font-family:Inter,system-ui,Helvetica,Arial,sans-serif;font-weight:800">Content protected</h2>
+        <p style="margin:0 0 20px;color:rgba(255,255,255,.85);line-height:1.5">
+          For security reasons this page is temporarily hidden. If you believe this is an error, please open the page in a normal browser window without developer tools.
+        </p>
+        <div style="margin-top:18px;">
+          <button id="${OVERLAY_ID}_close" style="background:#fff;color:#000;border:0;padding:10px 18px;border-radius:10px;font-weight:700;cursor:pointer">
+            Close overlay
+          </button>
+        </div>
+        <small style="display:block;margin-top:12px;color:rgba(255,255,255,.6)">Reason: ${reason}</small>
+      </div>
+    `;
+                document.documentElement.appendChild(overlay);
+                const btn = document.getElementById(`${OVERLAY_ID}_close`);
+                if (btn) btn.addEventListener('click', () => {
+                    overlay.remove();
+                });
+            }
+
+            // ---------- Disable right-click ----------
+            document.addEventListener('contextmenu', function(e) {
+                e.preventDefault();
+            }, {
+                capture: true
+            });
+
+            // ---------- Block copy / select shortcuts ----------
+            document.addEventListener('copy', function(e) {
+                e.preventDefault();
+            }, {
+                capture: true
+            });
+
+            document.addEventListener('cut', function(e) {
+                e.preventDefault();
+            }, {
+                capture: true
+            });
+
+            // Prevent Ctrl+A (select all) if you want:
+            // document.addEventListener('keydown', function(e){ if (e.ctrlKey && e.key === 'a') e.preventDefault(); });
+
+            // ---------- Block common developer shortcuts ----------
+            document.addEventListener('keydown', function(e) {
+                // Normalize key
+                const key = (e.key || '').toLowerCase();
+
+                // Conditions to block:
+                // F12
+                if (e.key === 'F12') {
+                    e.preventDefault();
+                    showOverlay('Developer tools (F12) detected');
+                    return false;
+                }
+
+                // Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+Shift+C
+                if (e.ctrlKey && e.shiftKey && (key === 'i' || key === 'j' || key === 'c')) {
+                    e.preventDefault();
+                    showOverlay('Developer tools (Ctrl+Shift+I/J/C) detected');
+                    return false;
+                }
+
+                // Ctrl+U (view-source), Ctrl+S (save), Ctrl+Shift+S
+                if (e.ctrlKey && (key === 'u' || key === 's')) {
+                    e.preventDefault();
+                    showOverlay('Shortcut blocked');
+                    return false;
+                }
+
+                // Cmd key (macOS) equivalents
+                if ((e.metaKey && key === 'u') || (e.metaKey && e.shiftKey && key === 'i')) {
+                    e.preventDefault();
+                    showOverlay('Shortcut blocked');
+                    return false;
+                }
+            }, {
+                capture: true
+            });
+
+            // ---------- Simple DevTools detection (heuristic) ----------
+            // Note: false positives possible. This is just a deterrent.
+            (function detectDevTools() {
+                let devtoolsOpen = false;
+
+                function isDevToolsOpen() {
+                    // Heuristic 1: window size difference
+                    const widthDiff = Math.abs(window.outerWidth - window.innerWidth);
+                    const heightDiff = Math.abs(window.outerHeight - window.innerHeight);
+                    if (widthDiff > DEVTOOLS_THRESHOLD || heightDiff > DEVTOOLS_THRESHOLD) return true;
+
+                    // Heuristic 2: devtools detection via console behavior
+                    let detected = false;
+                    const element = new Image();
+                    Object.defineProperty(element, 'id', {
+                        get: function() {
+                            detected = true; // getter executes when console tries to read object
+                            return 'devtools-detector';
+                        }
+                    });
+                    console.log('%c', element);
+                    return detected;
+                }
+
+                setInterval(function() {
+                    try {
+                        const openNow = isDevToolsOpen();
+                        if (openNow && !devtoolsOpen) {
+                            devtoolsOpen = true;
+                            showOverlay('Developer tools opened');
+                        } else if (!openNow && devtoolsOpen) {
+                            devtoolsOpen = false;
+                            // Optionally remove overlay automatically:
+                            const ov = document.getElementById(OVERLAY_ID);
+                            if (ov) ov.remove();
+                        }
+                    } catch (err) {
+                        // ignore detection errors
+                    }
+                }, CHECK_INTERVAL);
+            })();
+
+            // ---------- Optional: prevent easy view-source via data: URL ----------
+            // If someone opens view-source: the browser shows raw source; we can't stop that.
+            // So this is just a final reminder comment.
+
+            // ---------- End ----------
+        })();
+    </script>
+
+</body>
+
+</html>
